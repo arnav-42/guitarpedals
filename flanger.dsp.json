@@ -1,0 +1,107 @@
+{
+	"name": "Electro-Harmonix Deluxe Electric Mistress XO",
+	"filename": "flanger.dsp",
+	"version": "2.95.5",
+	"compile_options": "-lang wasm -fpga-mem-th 4 -ct 1 -es 1 -mcd 16 -mdd 1024 -mdy 33 -single -ftz 0",
+	"library_list": ["/opt/homebrew/Cellar/faust/2.95.5/share/faust/stdfaust.lib","/opt/homebrew/Cellar/faust/2.95.5/share/faust/basics.lib","/opt/homebrew/Cellar/faust/2.95.5/share/faust/phaflangers.lib","/opt/homebrew/Cellar/faust/2.95.5/share/faust/oscillators.lib","/opt/homebrew/Cellar/faust/2.95.5/share/faust/maths.lib","/opt/homebrew/Cellar/faust/2.95.5/share/faust/platform.lib","/opt/homebrew/Cellar/faust/2.95.5/share/faust/delays.lib"],
+	"include_pathnames": ["/opt/homebrew/Cellar/faust/2.95.5/share/faust","/opt/homebrew/Cellar/faust/2.95.5/bin//share/faust","/usr/local/share/faust","/usr/share/faust","/Users/arnav/GithubRepos/guitarpedals","/Users/arnav/GithubRepos/guitarpedals"],
+	"size": 8276,
+	"inputs": 1,
+	"outputs": 2,
+	"meta": [ 
+		{ "basics.lib/bypass1:author": "Julius Smith" },
+		{ "basics.lib/name": "Faust Basic Element Library" },
+		{ "basics.lib/toggle:author": "Vince" },
+		{ "basics.lib/version": "1.23.10" },
+		{ "compile_options": "-lang wasm -fpga-mem-th 4 -ct 1 -es 1 -mcd 16 -mdd 1024 -mdy 33 -single -ftz 0" },
+		{ "delays.lib/name": "Faust Delay Library" },
+		{ "delays.lib/version": "1.3.4" },
+		{ "filename": "flanger.dsp" },
+		{ "maths.lib/author": "GRAME" },
+		{ "maths.lib/copyright": "GRAME" },
+		{ "maths.lib/license": "LicenseRef-LGPL-2.1-or-later-with-Faust-exception" },
+		{ "maths.lib/name": "Faust Math Library" },
+		{ "maths.lib/version": "2.9.6" },
+		{ "name": "Electro-Harmonix Deluxe Electric Mistress XO" },
+		{ "oscillators.lib/lf_sawpos:author": "Bart Brouns, revised by Stéphane Letz" },
+		{ "oscillators.lib/lf_sawpos:licence": "LicenseRef-STK-4.3" },
+		{ "oscillators.lib/lf_triangle:author": "Bart Brouns" },
+		{ "oscillators.lib/lf_triangle:licence": "LicenseRef-STK-4.3" },
+		{ "oscillators.lib/name": "Faust Oscillator Library" },
+		{ "oscillators.lib/saw1:author": "Bart Brouns" },
+		{ "oscillators.lib/saw1:licence": "LicenseRef-STK-4.3" },
+		{ "oscillators.lib/version": "1.9.6" },
+		{ "phaflangers.lib/name": "Faust Phaser and Flanger Library" },
+		{ "phaflangers.lib/version": "1.1.4" },
+		{ "platform.lib/name": "Generic Platform Library" },
+		{ "platform.lib/version": "1.3.2" },
+		{ "version": "1.0" }
+	],
+	"ui": [ 
+		{
+			"type": "vgroup",
+			"label": "Electro-Harmonix Deluxe Electric Mistress XO",
+			"items": [ 
+				{
+					"type": "hslider",
+					"label": "COLOR",
+					"varname": "fHslider0",
+					"shortname": "COLOR",
+					"address": "/Electro-Harmonix_Deluxe_Electric_Mistress_XO/COLOR",
+					"init": 0.35,
+					"min": 0,
+					"max": 0.98,
+					"step": 0.001
+				},
+				{
+					"type": "hbargraph",
+					"label": "EFFECT LED",
+					"varname": "fHbargraph0",
+					"shortname": "EFFECT_LED",
+					"address": "/Electro-Harmonix_Deluxe_Electric_Mistress_XO/EFFECT_LED",
+					"min": 0,
+					"max": 1
+				},
+				{
+					"type": "checkbox",
+					"label": "FILTER MATRIX SWITCH",
+					"varname": "fCheckbox0",
+					"shortname": "FILTER_MATRIX_SWITCH",
+					"address": "/Electro-Harmonix_Deluxe_Electric_Mistress_XO/FILTER_MATRIX_SWITCH"
+				},
+				{
+					"type": "button",
+					"label": "FOOTSWITCH",
+					"varname": "fButton0",
+					"shortname": "FOOTSWITCH",
+					"address": "/Electro-Harmonix_Deluxe_Electric_Mistress_XO/FOOTSWITCH"
+				},
+				{
+					"type": "hslider",
+					"label": "RANGE",
+					"varname": "fHslider1",
+					"shortname": "RANGE",
+					"address": "/Electro-Harmonix_Deluxe_Electric_Mistress_XO/RANGE",
+					"init": 0.5,
+					"min": 0,
+					"max": 1,
+					"step": 0.001
+				},
+				{
+					"type": "hslider",
+					"label": "RATE",
+					"varname": "fHslider2",
+					"shortname": "RATE",
+					"address": "/Electro-Harmonix_Deluxe_Electric_Mistress_XO/RATE",
+					"meta": [
+						{ "unit": "Hz" }
+					],
+					"init": 0.5,
+					"min": 0.05,
+					"max": 10,
+					"step": 0.001
+				}
+			]
+		}
+	]
+}

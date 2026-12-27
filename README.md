@@ -19,3 +19,16 @@ Collection of guitar pedals
 | [`uni_vibe.dsp`](uni_vibe.dsp) | MXR | Uni-Vibe M68 |
 | [`vibrato.dsp`](vibrato.dsp) | BOSS | VB-2 Vibrato (original) |
 | [`wah.dsp`](wah.dsp) | Dunlop | Cry Baby Standard GCB95 |
+
+## Building
+
+**Requirements:** 
+- Node.js
+- Faust
+- Python 3). 
+
+**Instructions:** 
+- Run `npm run build && npm run dev`
+- Open `http://localhost:8000`
+
+> Be sure to allow microphone access and use headphones!

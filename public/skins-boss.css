@@ -1,0 +1,287 @@
+/* Original vector enclosure, measured against BOSS's compact-pedal product photographs.
+   The Faust controls remain native, focusable inputs above the illustration. */
+.boss-pedal {
+  --boss-paint: #287d82;
+  --boss-ink: #f7f8ed;
+  width: min(100%, 344px);
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: 0 29px 34px -15px #000c;
+  container-type: inline-size;
+  color: var(--boss-ink);
+}
+.boss-pedal::before { display: none; }
+.boss-pedal.skin-boss-ce2 { --boss-paint: #289eb7; --boss-ink: #10272f; }
+.boss-pedal.skin-boss-oc2 { --boss-paint: #53332d; --boss-ink: #f3f0e7; }
+.boss-pedal.skin-boss-vb2 { --boss-paint: #3785ae; --boss-ink: #f7f5e9; }
+.boss-pedal .pedal-face {
+  aspect-ratio: 250 / 423;
+  min-height: 0;
+  padding: 0;
+  display: block;
+  border-radius: 0;
+  overflow: visible;
+  background: none;
+  box-shadow: none;
+}
+.boss-pedal .pedal-face::before, .boss-pedal .pedal-face::after,
+.boss-pedal .pedal-screw { display: none; }
+.boss-pedal .boss-artwork {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 2px #0008);
+}
+.boss-pedal .boss-artwork .boss-paint { fill: var(--boss-paint); }
+.boss-pedal .pedal-top, .boss-pedal .pedal-controls,
+.boss-pedal .pedal-mark, .boss-pedal .pedal-jacks,
+.boss-pedal .pedal-bottom { position: absolute; z-index: 2; }
+.boss-pedal .pedal-top { inset: 1% 0 auto; height: 12%; min-height: 0; padding: 0; }
+.boss-pedal .pedal-brand, .boss-pedal .pedal-name, .boss-pedal .pedal-model { display: none; }
+.boss-pedal .meter-strip {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  margin: 0;
+  min-height: 0;
+}
+.boss-pedal .led-group { flex-direction: column-reverse; gap: .6cqw; }
+.boss-pedal .led-label {
+  font: 800 2.65cqw/1 Arial, Helvetica, sans-serif;
+  letter-spacing: .01em;
+  color: var(--boss-ink);
+  text-shadow: none;
+}
+.boss-pedal .led {
+  width: 3.5cqw;
+  height: 3.5cqw;
+  background: radial-gradient(circle at 42% 37%, #401f19, #1c1111 73%);
+  border: .55cqw solid #26282a;
+  box-shadow: 0 0 0 .35cqw #a8afa5, inset 0 1px 2px #000;
+}
+.boss-pedal .led.is-on {
+  background: radial-gradient(circle at 43% 35%, #fff1c4, #f13621 52%, #7c0e0a 85%);
+  box-shadow: 0 0 0 .35cqw #bfc5b8, 0 0 12px 3px #fa3a26b8;
+}
+.boss-pedal .pedal-controls { inset: 0; display: block; padding: 0; }
+.boss-pedal .control {
+  position: absolute;
+  width: 32%;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  gap: .5cqw;
+}
+.boss-pedal .control-label {
+  order: 2;
+  min-height: 0;
+  color: var(--boss-ink);
+  font: 800 3.5cqw/1 Arial, Helvetica, sans-serif;
+  letter-spacing: -.025em;
+  text-shadow: none;
+}
+.boss-pedal .control-value {
+  order: 3;
+  min-height: 0;
+  padding: 1px 4px;
+  border-radius: 3px;
+  color: #f8f8f5;
+  background: #172323e8;
+  font: 700 2.5cqw/1.25 Arial, sans-serif;
+  opacity: 0;
+  pointer-events: none;
+  white-space: nowrap;
+  transition: opacity .12s ease;
+}
+.boss-pedal .control:hover .control-value,
+.boss-pedal .control:focus-within .control-value { opacity: 1; }
+.boss-pedal .knob-wrap {
+  order: 1;
+  width: 27cqw;
+  height: 27cqw;
+  max-width: none;
+  flex: none;
+}
+.boss-pedal .knob-ticks {
+  inset: 0;
+  background: repeating-conic-gradient(from -135deg, var(--boss-ink) 0 2deg, transparent 2deg 30deg);
+  -webkit-mask: radial-gradient(circle, transparent 0 45%, #000 47% 50%, transparent 51%);
+  mask: radial-gradient(circle, transparent 0 45%, #000 47% 50%, transparent 51%);
+  opacity: .9;
+}
+.boss-pedal .knob-visual {
+  inset: 10%;
+  width: 80%;
+  height: 80%;
+  border: .6cqw solid #15191a;
+  background:
+    radial-gradient(circle at 42% 32%, #ffffffd9, transparent 19%),
+    radial-gradient(circle at 50% 50%, #f4f3e7 0 26%, #bcc3c3 34%, #777e81 39%, transparent 40%),
+    repeating-conic-gradient(#111617 0 7deg, #373d42 7deg 12deg, #171d21 12deg 19deg);
+  box-shadow: inset 1px 1px 1px #fff3, inset -2px -3px 3px #0008, 0 .8cqw 1cqw #0008;
+}
+.boss-pedal .knob-visual::before { inset: 39%; border: 0; background: #f8f7ec3d; }
+.boss-pedal .knob-visual::after {
+  top: 2%;
+  left: calc(50% - .55cqw);
+  width: 1.1cqw;
+  height: 17%;
+  border-radius: 0;
+  background: #fdfbf2;
+  box-shadow: 0 1px 1px #0009;
+}
+.boss-pedal .knob-input:focus-visible ~ .knob-visual { outline: 2px solid #fff; outline-offset: 1px; }
+.boss-pedal [data-control="RATE"] { top: 3.5%; left: 11.5%; }
+.boss-pedal [data-control="DEPTH"] { top: 3.5%; right: 11.5%; }
+.boss-pedal .pedal-jacks {
+  left: 9%;
+  right: 9%;
+  top: 36.4%;
+  min-height: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 0;
+  border: 0;
+  color: var(--boss-ink);
+  font: 800 4cqw/1 Arial, Helvetica, sans-serif;
+  letter-spacing: -.015em;
+  text-shadow: none;
+}
+.boss-pedal .pedal-mark {
+  inset: 45.2% 12% auto;
+  height: 14%;
+  min-height: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  color: var(--boss-ink);
+  font: 500 10.5cqw/.92 Arial, Helvetica, sans-serif;
+  letter-spacing: -.065em;
+  text-transform: none;
+  text-shadow: none;
+  white-space: nowrap;
+}
+.boss-pedal .boss-title { text-align: left; }
+.boss-pedal .boss-model {
+  align-self: flex-end;
+  margin-top: .6cqw;
+  font: 700 4.3cqw/1 Arial, Helvetica, sans-serif;
+  letter-spacing: -.015em;
+}
+.boss-pedal .pedal-bottom {
+  inset: 62.9% 8.6% 3.3%;
+  min-height: 0;
+  padding: 0;
+  display: block;
+  border: 0;
+}
+.boss-pedal .footswitch {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  padding: 0;
+  display: block;
+  overflow: hidden;
+  border: 1px solid #050a0c;
+  border-radius: 1.2cqw;
+  background:
+    linear-gradient(125deg, #ffffff15, transparent 14% 78%, #0008),
+    repeating-linear-gradient(0deg, #242b2f 0 2px, #262d31 2px 5px, #20272b 5px 7px);
+  box-shadow: inset 0 .5cqw 1cqw #000a, inset 0 -2cqw 1.8cqw #080b0c70, 0 .5cqw .5cqw #0008;
+  color: transparent;
+  font-size: 0;
+  transform: none;
+}
+.boss-pedal .footswitch::after {
+  content: "BOSS";
+  position: absolute;
+  inset: 9% 0 auto;
+  color: #1d2529;
+  font: 950 11.5cqw/1 "Arial Black", Arial, Helvetica, sans-serif;
+  letter-spacing: -.09em;
+  text-align: center;
+  text-shadow: -1px -1px 1px #090f11, 1px 1px 1px #6a7072;
+}
+.boss-pedal .footswitch:active, .boss-pedal .footswitch.is-active {
+  transform: translateY(.4cqw);
+  box-shadow: inset 0 1cqw 2cqw #000d, 0 .1cqw .5cqw #0008;
+}
+.boss-pedal .footswitch:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+
+/* TR-2 and OC-2: the third, smaller knob sits between the two primary controls. */
+.boss-pedal.skin-boss-tr2 [data-control="WAVE"],
+.boss-pedal.skin-boss-oc2 [data-control="DIRECT_LEVEL"] { top: 17%; left: 34%; }
+.boss-pedal.skin-boss-tr2 [data-control="WAVE"] .knob-wrap,
+.boss-pedal.skin-boss-oc2 [data-control="DIRECT_LEVEL"] .knob-wrap { width: 20cqw; height: 20cqw; }
+.boss-pedal.skin-boss-tr2 [data-control="WAVE"] .control-label,
+.boss-pedal.skin-boss-oc2 [data-control="DIRECT_LEVEL"] .control-label {
+  position: absolute;
+  bottom: calc(100% - .4cqw);
+  white-space: nowrap;
+}
+.boss-pedal.skin-boss-oc2 [data-control="OCT_2"] { top: 3.5%; left: 11.5%; }
+.boss-pedal.skin-boss-oc2 [data-control="OCT_1"] { top: 3.5%; right: 11.5%; }
+.boss-pedal.skin-boss-oc2 [data-control="DIRECT_LEVEL"] { top: 16.5%; }
+.boss-pedal.skin-boss-oc2 [data-control="DIRECT_LEVEL"] .control-label { font-size: 3cqw; }
+/* On the three-knob housings, the side legends sit below the center knob. */
+.boss-pedal:is(.skin-boss-tr2, .skin-boss-oc2) [data-control="RATE"] .control-label,
+.boss-pedal:is(.skin-boss-tr2, .skin-boss-oc2) [data-control="DEPTH"] .control-label,
+.boss-pedal.skin-boss-oc2 [data-control^="OCT_"] .control-label { margin-top: 5cqw; }
+.boss-pedal.skin-boss-oc2 .pedal-mark { font-size: 12cqw; }
+
+/* The original CE-2 has no wave/mode selector. Its two controls fill the top panel. */
+.boss-pedal.skin-boss-ce2 [data-control="RATE"],
+.boss-pedal.skin-boss-ce2 [data-control="DEPTH"] { top: 7%; }
+.boss-pedal.skin-boss-ce2 .pedal-jacks { font-size: 3.7cqw; }
+
+/* VB-2: three top knobs with a three-position mechanical-style mode control. */
+.boss-pedal.skin-boss-vb2 [data-control="RATE"] { top: 4.7%; left: 7%; width: 28%; }
+.boss-pedal.skin-boss-vb2 [data-control="DEPTH"] { top: 4.7%; left: 36%; width: 28%; }
+.boss-pedal.skin-boss-vb2 [data-control="RISE_TIME"] { top: 4.7%; right: 7%; width: 28%; }
+.boss-pedal.skin-boss-vb2 .knob-wrap { width: 22cqw; height: 22cqw; }
+.boss-pedal.skin-boss-vb2 .control-label { font-size: 2.9cqw; white-space: nowrap; }
+.boss-pedal.skin-boss-vb2 .meter-strip { left: 50%; top: -.4cqw; }
+.boss-pedal.skin-boss-vb2 [data-control^="MODE_"] {
+  top: 27%;
+  left: 19%;
+  width: 62%;
+  gap: 0;
+}
+.boss-pedal.skin-boss-vb2 [data-control^="MODE_"] .control-label { font-size: 2.9cqw; }
+.boss-pedal.skin-boss-vb2 .selector-input {
+  order: 1;
+  min-height: 7cqw;
+  padding: 0;
+  border: 1px solid #13191b;
+  border-radius: 1cqw;
+  background: linear-gradient(#1b2428, #4a565b 48%, #0c1112);
+}
+.boss-pedal.skin-boss-vb2 .selector-option {
+  padding: 0;
+  color: #e8e8df;
+  border-right: 1px solid #747e7f;
+  background: transparent;
+  font: 700 2.5cqw/1 Arial, sans-serif;
+  letter-spacing: -.02em;
+}
+.boss-pedal.skin-boss-vb2 .selector-option.is-selected {
+  color: #171d1f;
+  background: linear-gradient(#e8e7dd, #a8adb0);
+  box-shadow: inset 0 1px #fff, inset 0 -1px #5e686b;
+}
+.boss-pedal.skin-boss-vb2 .pedal-mark { font-size: 10cqw; }
+
+@media (max-width: 520px) {
+  .boss-pedal, .boss-pedal .pedal-face { min-height: 0; }
+}

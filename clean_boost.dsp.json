@@ -1,0 +1,59 @@
+{
+	"name": "MXR Micro Amp M133",
+	"filename": "clean_boost.dsp",
+	"version": "2.95.5",
+	"compile_options": "-lang wasm -fpga-mem-th 4 -ct 1 -es 1 -mcd 16 -mdd 1024 -mdy 33 -single -ftz 0",
+	"library_list": ["/opt/homebrew/Cellar/faust/2.95.5/share/faust/stdfaust.lib","/opt/homebrew/Cellar/faust/2.95.5/share/faust/basics.lib"],
+	"include_pathnames": ["/opt/homebrew/Cellar/faust/2.95.5/share/faust","/opt/homebrew/Cellar/faust/2.95.5/bin//share/faust","/usr/local/share/faust","/usr/share/faust","/Users/arnav/GithubRepos/guitarpedals","/Users/arnav/GithubRepos/guitarpedals"],
+	"size": 32,
+	"inputs": 1,
+	"outputs": 1,
+	"meta": [ 
+		{ "basics.lib/bypass1:author": "Julius Smith" },
+		{ "basics.lib/name": "Faust Basic Element Library" },
+		{ "basics.lib/toggle:author": "Vince" },
+		{ "basics.lib/version": "1.23.10" },
+		{ "compile_options": "-lang wasm -fpga-mem-th 4 -ct 1 -es 1 -mcd 16 -mdd 1024 -mdy 33 -single -ftz 0" },
+		{ "filename": "clean_boost.dsp" },
+		{ "name": "MXR Micro Amp M133" },
+		{ "version": "1.0" }
+	],
+	"ui": [ 
+		{
+			"type": "vgroup",
+			"label": "MXR Micro Amp M133",
+			"items": [ 
+				{
+					"type": "button",
+					"label": "FOOTSWITCH",
+					"varname": "fButton0",
+					"shortname": "FOOTSWITCH",
+					"address": "/MXR_Micro_Amp_M133/FOOTSWITCH"
+				},
+				{
+					"type": "hslider",
+					"label": "GAIN",
+					"varname": "fHslider0",
+					"shortname": "GAIN",
+					"address": "/MXR_Micro_Amp_M133/GAIN",
+					"meta": [
+						{ "unit": "dB" }
+					],
+					"init": 0,
+					"min": 0,
+					"max": 26,
+					"step": 0.1
+				},
+				{
+					"type": "hbargraph",
+					"label": "LED/STATUS",
+					"varname": "fHbargraph0",
+					"shortname": "LED_STATUS",
+					"address": "/MXR_Micro_Amp_M133/LED_STATUS",
+					"min": 0,
+					"max": 1
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101216">
+    <title>Guitar Pedals</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="skins-boss.css">
+    <link rel="stylesheet" href="skins-mxr-mutron.css">
+    <link rel="stylesheet" href="skins-other.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <div>
+          <h1>Guitar Pedals</h1>
+        </div>
+        <div class="transport">
+          <span id="audio-status" class="status-dot" aria-hidden="true"></span>
+          <span id="audio-status-label">Audio stopped</span>
+          <button id="audio-toggle" class="transport-button" type="button">Start audio</button>
+        </div>
+      </header>
+
+      <div class="workspace">
+        <aside class="pedal-list" aria-label="Pedal models">
+          <div class="list-heading">
+            <span>Pedal board</span>
+            <span id="pedal-count" class="count-badge">—</span>
+          </div>
+          <div id="pedal-nav" class="pedal-nav" aria-live="polite"></div>
+        </aside>
+
+        <section id="pedal-stage" class="stage" aria-live="polite">
+          <div class="loading-card">Loading Faust pedal catalog…</div>
+        </section>
+      </div>
+
+      <footer class="app-footer">
+        <span>Use headphones to avoid feedback.</span>
+        <span>Microphone access is required for live input.</span>
+      </footer>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

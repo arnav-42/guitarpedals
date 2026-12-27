@@ -1,0 +1,139 @@
+{
+	"name": "MXR Carbon Copy M169 Analog Delay",
+	"filename": "analog_delay.dsp",
+	"version": "2.95.5",
+	"compile_options": "-lang wasm -fpga-mem-th 4 -ct 1 -es 1 -mcd 16 -mdd 1024 -mdy 33 -single -ftz 0",
+	"library_list": ["/opt/homebrew/Cellar/faust/2.95.5/share/faust/stdfaust.lib","/opt/homebrew/Cellar/faust/2.95.5/share/faust/basics.lib","/opt/homebrew/Cellar/faust/2.95.5/share/faust/delays.lib","/opt/homebrew/Cellar/faust/2.95.5/share/faust/maths.lib","/opt/homebrew/Cellar/faust/2.95.5/share/faust/platform.lib","/opt/homebrew/Cellar/faust/2.95.5/share/faust/oscillators.lib"],
+	"include_pathnames": ["/opt/homebrew/Cellar/faust/2.95.5/share/faust","/opt/homebrew/Cellar/faust/2.95.5/bin//share/faust","/usr/local/share/faust","/usr/share/faust","/Users/arnav/GithubRepos/guitarpedals","/Users/arnav/GithubRepos/guitarpedals"],
+	"size": 524384,
+	"inputs": 1,
+	"outputs": 1,
+	"meta": [ 
+		{ "basics.lib/bypass1:author": "Julius Smith" },
+		{ "basics.lib/name": "Faust Basic Element Library" },
+		{ "basics.lib/toggle:author": "Vince" },
+		{ "basics.lib/version": "1.23.10" },
+		{ "compile_options": "-lang wasm -fpga-mem-th 4 -ct 1 -es 1 -mcd 16 -mdd 1024 -mdy 33 -single -ftz 0" },
+		{ "delays.lib/name": "Faust Delay Library" },
+		{ "delays.lib/version": "1.3.4" },
+		{ "filename": "analog_delay.dsp" },
+		{ "maths.lib/author": "GRAME" },
+		{ "maths.lib/copyright": "GRAME" },
+		{ "maths.lib/license": "LicenseRef-LGPL-2.1-or-later-with-Faust-exception" },
+		{ "maths.lib/name": "Faust Math Library" },
+		{ "maths.lib/version": "2.9.6" },
+		{ "name": "MXR Carbon Copy M169 Analog Delay" },
+		{ "oscillators.lib/lf_sawpos:author": "Bart Brouns, revised by Stéphane Letz" },
+		{ "oscillators.lib/lf_sawpos:licence": "LicenseRef-STK-4.3" },
+		{ "oscillators.lib/lf_triangle:author": "Bart Brouns" },
+		{ "oscillators.lib/lf_triangle:licence": "LicenseRef-STK-4.3" },
+		{ "oscillators.lib/name": "Faust Oscillator Library" },
+		{ "oscillators.lib/saw1:author": "Bart Brouns" },
+		{ "oscillators.lib/saw1:licence": "LicenseRef-STK-4.3" },
+		{ "oscillators.lib/version": "1.9.6" },
+		{ "platform.lib/name": "Generic Platform Library" },
+		{ "platform.lib/version": "1.3.2" },
+		{ "version": "1.0" }
+	],
+	"ui": [ 
+		{
+			"type": "vgroup",
+			"label": "MXR Carbon Copy M169 Analog Delay",
+			"items": [ 
+				{
+					"type": "hslider",
+					"label": "DELAY",
+					"varname": "fHslider2",
+					"shortname": "DELAY",
+					"address": "/MXR_Carbon_Copy_M169_Analog_Delay/DELAY",
+					"meta": [
+						{ "unit": "ms" }
+					],
+					"init": 350,
+					"min": 20,
+					"max": 600,
+					"step": 1
+				},
+				{
+					"type": "button",
+					"label": "FOOTSWITCH",
+					"varname": "fButton0",
+					"shortname": "FOOTSWITCH",
+					"address": "/MXR_Carbon_Copy_M169_Analog_Delay/FOOTSWITCH"
+				},
+				{
+					"type": "hslider",
+					"label": "Internal RATE trim",
+					"varname": "fHslider4",
+					"shortname": "Internal_RATE_trim",
+					"address": "/MXR_Carbon_Copy_M169_Analog_Delay/Internal_RATE_trim",
+					"meta": [
+						{ "unit": "Hz" }
+					],
+					"init": 1.5,
+					"min": 0.1,
+					"max": 10,
+					"step": 0.01
+				},
+				{
+					"type": "hslider",
+					"label": "Internal WIDTH trim",
+					"varname": "fHslider3",
+					"shortname": "Internal_WIDTH_trim",
+					"address": "/MXR_Carbon_Copy_M169_Analog_Delay/Internal_WIDTH_trim",
+					"init": 0.25,
+					"min": 0,
+					"max": 1,
+					"step": 0.001
+				},
+				{
+					"type": "hbargraph",
+					"label": "LED/MOD",
+					"varname": "fHbargraph1",
+					"shortname": "LED_MOD",
+					"address": "/MXR_Carbon_Copy_M169_Analog_Delay/LED_MOD",
+					"min": 0,
+					"max": 1
+				},
+				{
+					"type": "hbargraph",
+					"label": "LED/STATUS",
+					"varname": "fHbargraph0",
+					"shortname": "LED_STATUS",
+					"address": "/MXR_Carbon_Copy_M169_Analog_Delay/LED_STATUS",
+					"min": 0,
+					"max": 1
+				},
+				{
+					"type": "hslider",
+					"label": "MIX",
+					"varname": "fHslider0",
+					"shortname": "MIX",
+					"address": "/MXR_Carbon_Copy_M169_Analog_Delay/MIX",
+					"init": 0.35,
+					"min": 0,
+					"max": 1,
+					"step": 0.001
+				},
+				{
+					"type": "checkbox",
+					"label": "MOD SWITCH",
+					"varname": "fCheckbox0",
+					"shortname": "MOD_SWITCH",
+					"address": "/MXR_Carbon_Copy_M169_Analog_Delay/MOD_SWITCH"
+				},
+				{
+					"type": "hslider",
+					"label": "REGEN",
+					"varname": "fHslider1",
+					"shortname": "REGEN",
+					"address": "/MXR_Carbon_Copy_M169_Analog_Delay/REGEN",
+					"init": 0.35,
+					"min": 0,
+					"max": 0.95,
+					"step": 0.001
+				}
+			]
+		}
+	]
+}

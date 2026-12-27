@@ -1,0 +1,237 @@
+/* JHS 3 Series Bit Crusher: white enclosure, squared control rail, generous empty face. */
+.skin-jhs {
+  --ink: #202124;
+  --ink-muted: #55565a;
+  width: min(100%, 374px);
+  min-height: 628px;
+  border: 2px solid #d1d1cd;
+  border-radius: 22px;
+  background: #f3f3f0;
+  color: #202124;
+}
+.skin-jhs .pedal-face {
+  min-height: 624px;
+  padding: 21px 21px 16px;
+  background: linear-gradient(115deg, #fff 0%, #f6f6f4 65%, #e7e7e4 100%);
+  box-shadow: inset 4px 4px 8px #fff, inset -5px -4px 13px #b7b8b64d;
+}
+.skin-jhs .pedal-face::before { display: none; }
+.skin-jhs .pedal-screw { display: none; }
+.skin-jhs .pedal-top { min-height: 47px; padding: 0 0 12px; text-align: right; }
+.skin-jhs .pedal-name { margin: 0; color: #191a1c; font: 700 1.08rem/1.2 Arial, sans-serif; letter-spacing: .13em; text-shadow: none; white-space: nowrap; }
+.skin-jhs .pedal-model { display: none; }
+.skin-jhs .pedal-brand { position: absolute; top: 495px; left: 2px; color: #131416; font: 900 2.5rem/.92 Arial Black, Arial, sans-serif; letter-spacing: -.11em; text-shadow: none; }
+.skin-jhs .pedal-brand::after { content: "3 SERIES"; display: block; width: max-content; margin: 3px 0 0 2px; padding: 2px 5px; background: #171719; color: white; font: 700 .72rem/1 Arial, sans-serif; letter-spacing: .05em; }
+.skin-jhs .meter-strip { position: absolute; right: 22px; top: 506px; min-height: 0; margin: 0; }
+.skin-jhs .led { width: 17px; height: 17px; background: #77282b; border: 1px solid #661d20; }
+.skin-jhs .led.is-on { background: #f6373c; box-shadow: 0 0 11px #f6373c, inset 2px 2px 4px #fff9; }
+.skin-jhs .led-label { display: none; }
+.skin-jhs .pedal-controls {
+  flex: 0 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-areas: "crush sample filter" ". . type";
+  grid-template-rows: 115px 83px;
+  gap: 9px 3px;
+  padding: 5px 1px 0;
+  border: 0;
+  position: relative;
+}
+.skin-jhs .pedal-controls::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 121px; border: 2px solid #27282b; pointer-events: none; }
+.skin-jhs [data-control="CRUSH_24_bit_1_bit"] { grid-area: crush; }
+.skin-jhs [data-control="SAMPLE_RATE_32_768kHz_2_5Hz"] { grid-area: sample; }
+.skin-jhs [data-control="FILTER_CLOSED_0_OPEN_1"] { grid-area: filter; }
+.skin-jhs [data-control="TYPE_TOGGLE_LP_0_MID_HP_LP_1"] { grid-area: type; padding-top: 7px; }
+.skin-jhs .control-label { order: 2; color: #202124; min-height: 0; font: 700 .64rem/1.15 Arial, sans-serif; letter-spacing: 0; }
+.skin-jhs .control-value { order: 3; color: #57585a; font-size: .56rem; }
+.skin-jhs .knob-wrap { order: 1; width: min(100%, 98px); height: 77px; }
+.skin-jhs .knob-ticks { display: none; }
+.skin-jhs .knob-visual { width: 71px; height: 71px; inset: 3px auto auto 50%; margin-left: -35.5px; border-radius: 50%; border: 2px solid #111; background: linear-gradient(90deg, #0d0e10 0%, #37383a 48%, #101113 100%); box-shadow: inset 2px 1px #70707077, 0 4px 4px #0006; }
+.skin-jhs .knob-visual::after { width: 4px; height: 23px; top: 3px; left: calc(50% - 2px); background: #fff; }
+.skin-jhs [data-control="TYPE_TOGGLE_LP_0_MID_HP_LP_1"] .control-label { font-size: .64rem; }
+.skin-jhs .toggle-input { order: 1; min-width: 70px; min-height: 39px; padding: 2px 5px; border: 2px solid #767873; border-radius: 8px; color: #202124; background: linear-gradient(90deg, #b7bab9, #fff 47%, #9c9f9e); font-size: 0; box-shadow: inset 0 1px #fff, 0 2px 3px #0003; }
+.skin-jhs .toggle-input::after { content: ""; display: block; width: 20px; height: 20px; margin: auto; border: 1px solid #424442; border-radius: 50%; background: linear-gradient(135deg, #fafafa, #898b8a); box-shadow: 0 2px 2px #0005; }
+.skin-jhs .toggle-input[aria-pressed="true"] { background: linear-gradient(90deg, #c7c9c6, #eee 50%, #888b88); }
+.skin-jhs .toggle-input[aria-pressed="true"]::after { transform: translateX(13px); }
+.skin-jhs .pedal-mark { display: none; }
+.skin-jhs .pedal-jacks { position: absolute; top: 63%; left: 6%; right: 6%; margin: 0; padding: 0; border: 0; color: #252628; font-size: .65rem; text-shadow: none; }
+.skin-jhs .pedal-jacks span { writing-mode: vertical-rl; padding: 5px 2px; border-right: 2px solid currentColor; }
+.skin-jhs .pedal-jacks span:first-child { transform: rotate(180deg); }
+.skin-jhs .pedal-bottom { position: absolute; left: 0; right: 0; bottom: 38px; min-height: 97px; padding: 0; border: 0; }
+.skin-jhs .footswitch { width: 72px; min-height: 72px; border-radius: 50%; padding: 0; color: transparent; background: radial-gradient(circle, #e4e4df 0 47%, #979a98 48% 52%, #d5d6d0 53% 65%, #797d79 66%); box-shadow: 0 3px 0 #656764, 0 6px 9px #0006; }
+
+/* Deluxe Electric Mistress XO: cream die-cast border and neon-green printed black face. */
+.skin-ehx { --ink: #edfff1; --ink-muted: #cbe9d0; width: min(100%, 438px); min-height: 636px; border: 9px solid #e7e6df; border-radius: 23px; background: #e5e4dc; color: #f4fff5; }
+.skin-ehx .pedal-face { min-height: 618px; padding: 18px 21px 14px; border-radius: 14px; background: linear-gradient(194deg, #101716 0 48%, #26d154 48% 100%); box-shadow: inset 0 0 0 3px #27e55c, inset 0 0 0 6px #07120c; }
+.skin-ehx .pedal-face::before { display: none; }
+.skin-ehx .pedal-screw { display: none; }
+.skin-ehx .pedal-top { min-height: 21px; padding: 0; }
+.skin-ehx .pedal-brand { position: absolute; left: 0; top: 493px; width: 100%; color: #092014; font: italic 1.27rem/1 Georgia, serif; letter-spacing: -.055em; text-transform: lowercase; text-shadow: none; white-space: nowrap; }
+.skin-ehx .pedal-name, .skin-ehx .pedal-model { display: none; }
+.skin-ehx .meter-strip { position: absolute; left: 50%; top: 335px; transform: translateX(-50%); margin: 0; min-height: 0; }
+.skin-ehx .led { width: 14px; height: 14px; background: #521b21; }
+.skin-ehx .led.is-on { background: #fa3a3d; box-shadow: 0 0 11px #ff4949, inset 2px 2px 4px #fff8; }
+.skin-ehx .led-label { display: none; }
+.skin-ehx .pedal-controls { flex: 0 0 auto; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-areas: "color range rate" ". matrix matrix"; grid-template-rows: 126px 94px; gap: 3px 3px; padding: 0 0 8px; }
+.skin-ehx [data-control="COLOR"] { grid-area: color; }
+.skin-ehx [data-control="RANGE"] { grid-area: range; }
+.skin-ehx [data-control="RATE"] { grid-area: rate; }
+.skin-ehx [data-control="FILTER_MATRIX_SWITCH"] { grid-area: matrix; display: grid; grid-template-columns: 68px 102px; grid-template-rows: 52px 18px; grid-template-areas: "toggle label" "value value"; width: 170px; max-width: 100%; justify-self: center; align-items: center; }
+.skin-ehx .control-label { order: 2; color: #f4fff5; min-height: 0; font: 700 .69rem/1.2 Arial, sans-serif; letter-spacing: .035em; }
+.skin-ehx .control-value { order: 3; color: #d0edd4; font-size: .58rem; }
+.skin-ehx .knob-wrap { order: 1; width: min(100%, 100px); height: 83px; }
+.skin-ehx .knob-ticks { display: none; }
+.skin-ehx .knob-visual { inset: 5px auto auto 50%; margin-left: -36px; width: 72px; height: 72px; border: 2px solid #030707; background: radial-gradient(circle at 37% 30%, #303533 0 22%, #131615 65%, #080a09 100%); box-shadow: 0 4px 4px #000a, inset 0 0 0 4px #101312, inset 0 0 0 6px #333b33; }
+.skin-ehx .knob-visual::after { top: 5px; height: 19px; width: 3px; left: calc(50% - 1.5px); background: #f5fcf2; }
+.skin-ehx [data-control="FILTER_MATRIX_SWITCH"] .control-label { grid-area: label; text-align: left; font-size: .65rem; }
+.skin-ehx [data-control="FILTER_MATRIX_SWITCH"] .control-value { grid-area: value; justify-self: start; margin-left: 22px; }
+.skin-ehx .toggle-input { grid-area: toggle; justify-self: center; min-width: 68px; min-height: 44px; padding: 0; border: 0; color: transparent; background: radial-gradient(circle at center, #d3d6d0 0 18%, #585c59 20% 25%, transparent 27%); box-shadow: none; font-size: 0; }
+.skin-ehx .toggle-input::after { content: ""; display: block; width: 36px; height: 6px; margin: auto; border-radius: 4px; background: linear-gradient(#fafafa, #767d77); box-shadow: 1px 2px 2px #000; transform: rotate(-25deg); }
+.skin-ehx .toggle-input[aria-pressed="true"] { background: radial-gradient(circle at center, #d3d6d0 0 18%, #585c59 20% 25%, transparent 27%); box-shadow: none; }
+.skin-ehx .toggle-input[aria-pressed="true"]::after { transform: rotate(25deg); }
+.skin-ehx .pedal-mark { position: absolute; top: 226px; left: 10%; right: 10%; min-height: 113px; padding: 12px 5px 0; color: #0a170e; font-size: 0; text-shadow: 1px 1px #58f681; pointer-events: none; }
+.skin-ehx .pedal-mark::before { content: "DELUXE"; position: absolute; top: -42px; left: 0; font: 900 .98rem/1 Arial, sans-serif; letter-spacing: -.04em; }
+.skin-ehx .pedal-mark::after { content: "electric\A mistress"; white-space: pre-line; -webkit-text-stroke: .7px #33ed66; font: 900 clamp(2rem, 7vw, 3.25rem)/.83 Arial Black, Arial, sans-serif; letter-spacing: -.085em; text-transform: lowercase; }
+.skin-ehx .pedal-jacks { position: absolute; top: 48%; left: 6px; right: 6px; margin: 0; padding: 0; border: 0; color: #0a2211; text-shadow: none; pointer-events: none; }
+.skin-ehx .pedal-jacks span { writing-mode: vertical-rl; white-space: pre-line; font-size: .55rem; }
+.skin-ehx .pedal-jacks span:last-child { color: #edfff1; }
+.skin-ehx .pedal-bottom { position: absolute; top: 61%; left: 0; right: 0; min-height: 92px; padding: 0; border: 0; }
+.skin-ehx .footswitch { width: 68px; min-height: 68px; border-radius: 50%; padding: 0; color: transparent; background: radial-gradient(circle, #e4e6e2 0 48%, #8c908c 49% 54%, #cdd0c9 55% 64%, #747873 65%); box-shadow: 0 3px 0 #555b54, 0 5px 8px #0007; }
+
+/* SF300: narrow bright-orange case, black control deck, large hinged treadle. */
+.skin-sf300 { --ink: #f1eee5; --ink-muted: #dfd8d2; width: min(100%, 365px); min-height: 652px; border: 4px solid #c44516; border-radius: 24px 24px 28px 28px; background: #ef5821; color: #f7f4ec; }
+.skin-sf300 .pedal-face { min-height: 644px; padding: 15px 12px 10px; border-radius: 20px 20px 24px 24px; background: linear-gradient(#ee6029, #ee5a23 60%, #d94b1d); box-shadow: inset 0 2px #ffa36c, inset 0 -5px #a63b19; }
+.skin-sf300 .pedal-face::before { display: none; }
+.skin-sf300 .pedal-screw { display: none; }
+.skin-sf300 .pedal-top { min-height: 25px; padding: 0; }
+.skin-sf300 .pedal-brand, .skin-sf300 .pedal-name, .skin-sf300 .pedal-model { display: none; }
+.skin-sf300 .meter-strip { position: absolute; left: 50%; top: -2px; transform: translateX(-50%); margin: 0; min-height: 0; }
+.skin-sf300 .led { width: 12px; height: 12px; background: #6d2514; }
+.skin-sf300 .led.is-on { background: #f4dd32; box-shadow: 0 0 10px #ffde35; }
+.skin-sf300 .led-label { color: #f5efe5; font-size: .52rem; white-space: nowrap; }
+.skin-sf300 .pedal-controls { flex: 0 0 auto; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-areas: "level treble gain mode" ". bass . mode"; grid-template-rows: 102px 100px; gap: 0 2px; align-content: start; padding: 6px 5px 10px; border: 2px solid #171c1d; border-radius: 9px; background: #272b2c; }
+.skin-sf300 [data-control="LEVEL"] { grid-area: level; }
+.skin-sf300 [data-control="TREBLE"] { grid-area: treble; }
+.skin-sf300 [data-control="GAIN"] { grid-area: gain; }
+.skin-sf300 [data-control="BASS"] { grid-area: bass; }
+.skin-sf300 [data-control="MODE_FUZZ_1_0_FUZZ_2_1_BOOST_2"] { grid-area: mode; align-self: start; }
+.skin-sf300 .control { gap: 2px; }
+.skin-sf300 .control-label { min-height: 14px; color: #fff8ee; font: 700 .52rem/1.1 Arial, sans-serif; letter-spacing: .025em; }
+.skin-sf300 .control-value { min-height: 0; font-size: .55rem; }
+.skin-sf300 .knob-wrap { width: min(100%, 69px); height: 69px; }
+.skin-sf300 .knob-ticks { display: none; }
+.skin-sf300 .knob-visual { inset: 5px auto auto 50%; margin-left: -29px; width: 58px; height: 58px; border: 2px solid #dc5525; background: radial-gradient(circle at 43% 35%, #505658, #161a1b 67%); box-shadow: inset 0 0 0 2px #242929, 0 3px 4px #0009; }
+.skin-sf300 .knob-visual::after { top: 5px; height: 19px; width: 2px; left: calc(50% - 1px); background: #f4e2c9; }
+.skin-sf300 [data-control="MODE_FUZZ_1_0_FUZZ_2_1_BOOST_2"] .control-label { margin-bottom: 9px; }
+.skin-sf300 .selector-input { width: 100%; min-height: 104px; flex-direction: column; border: 1px solid #000; background: #151a1a; }
+.skin-sf300 .selector-option { width: 100%; min-height: 34px; padding: 4px 1px; border-right: 0; border-bottom: 1px solid #ffffff33; color: #f6f0e9; font-size: .5rem; }
+.skin-sf300 .selector-option.is-selected { color: #121516; background: #f8dc46; }
+.skin-sf300 .pedal-mark { position: absolute; top: 43%; left: 16px; right: 16px; min-height: 83px; margin: 0; padding: 5px 3px; border: 2px solid #a9391d; border-radius: 9px; color: #172123; font-size: 0; text-shadow: none; pointer-events: none; }
+.skin-sf300 .pedal-mark::before { content: "SUPER\A FUZZ"; white-space: pre; font: 900 1.55rem/.94 Arial Black, Arial, sans-serif; letter-spacing: .02em; text-align: center; }
+.skin-sf300 .pedal-mark::after { content: "SF300"; position: absolute; top: calc(100% + 11px); left: 50%; transform: translateX(-50%); padding: 1px 5px; border-radius: 2px; color: #ff6d37; background: #22292a; font: 900 .8rem/1 Arial Black, Arial, sans-serif; letter-spacing: -.03em; }
+.skin-sf300 .pedal-jacks { position: absolute; top: 41%; left: 16px; right: 16px; border: 0; padding: 0; color: #192122; text-shadow: none; pointer-events: none; }
+.skin-sf300 .pedal-bottom { position: absolute; top: 60%; left: 14px; right: 14px; bottom: 13px; min-height: 0; padding: 0; border: 0; }
+.skin-sf300 .footswitch { width: 100%; height: 100%; min-height: 124px; border: 2px solid #141818; border-radius: 42px 42px 18px 18px; padding: 0; color: transparent; background: linear-gradient(160deg, #272b2d 0%, #15191b 63%, #101314); box-shadow: inset 0 3px #50525255, inset 0 -6px 9px #0008, 0 5px 0 #9d3013; font-size: 0; }
+.skin-sf300 .footswitch::after { content: "behringer"; color: #060909; font: 800 1.4rem Arial, sans-serif; letter-spacing: -.07em; text-shadow: 0 1px #54595a66; }
+
+/* MF-102: walnut side cheeks, flat black instrument panel and white LFO/MODULATOR bays. */
+.skin-moog { --ink: #f0eee9; --ink-muted: #d1d1c9; width: min(100%, 504px); min-height: 738px; border: 0; border-radius: 7px; background: linear-gradient(90deg, #653b18, #b47b3c 4%, #935a26 8%, #171818 8% 92%, #9c602b 92%, #b47b3c 96%, #593414); color: #f6f6f2; }
+.skin-moog .pedal-face { min-height: 718px; margin: 10px 30px; padding: 17px 17px 13px; border-radius: 3px; background: linear-gradient(#222323, #151616); box-shadow: 0 0 0 2px #121313, inset 0 0 9px #0007; }
+.skin-moog .pedal-face::before { display: none; }
+.skin-moog .pedal-screw { background: radial-gradient(circle at 36% 34%, #a8aaa5 0 8%, #242728 9% 60%, #080a0a 61%); }
+.skin-moog .pedal-screw-top-left, .skin-moog .pedal-screw-top-right { top: 14px; }
+.skin-moog .pedal-top { min-height: 83px; padding: 1px 8px 0; text-align: left; }
+.skin-moog .pedal-brand { font-size: 0; text-shadow: none; }
+.skin-moog .pedal-brand::after { content: "moogerfooger®"; font: 800 clamp(1.15rem, 5vw, 1.68rem)/1 Arial, sans-serif; letter-spacing: -.075em; }
+.skin-moog .pedal-name { position: absolute; right: 2px; top: 0; width: 105px; color: #eee; font: italic 700 .8rem/1.22 Arial, sans-serif; text-align: right; letter-spacing: .035em; text-shadow: none; }
+.skin-moog .pedal-model { margin-top: 8px; color: #b6b9b5; font-size: .55rem; letter-spacing: .05em; }
+.skin-moog .meter-strip { position: absolute; left: 48%; top: 341px; transform: translateX(-50%); margin: 0; min-height: 0; }
+.skin-moog .led-group { display: grid; justify-items: center; gap: 3px; }
+.skin-moog .led { width: 13px; height: 13px; background: #444a49; }
+.skin-moog .led.is-on { background: #62c4e4; box-shadow: 0 0 10px #62c4e4; }
+.skin-moog .led-label { font-size: .51rem; color: #eee; }
+.skin-moog .pedal-controls { flex: 0 0 auto; grid-template-columns: minmax(0, 1fr) 67px minmax(0, 1fr); grid-template-areas: "amount drive mix" "wave carrier high" "rate . freq"; grid-template-rows: 135px 112px 116px; gap: 3px 6px; padding: 10px 8px 12px; position: relative; }
+.skin-moog .pedal-controls::before, .skin-moog .pedal-controls::after { content: ""; position: absolute; top: 0; bottom: 0; width: calc((100% - 99px) / 2); border: 2px solid #e2e5df; border-radius: 10px; pointer-events: none; }
+.skin-moog .pedal-controls::before { left: 2px; }
+.skin-moog .pedal-controls::after { right: 2px; }
+.skin-moog [data-control="LFO_AMOUNT"] { grid-area: amount; }
+.skin-moog [data-control="DRIVE"] { grid-area: drive; }
+.skin-moog [data-control="MIX"] { grid-area: mix; }
+.skin-moog [data-control="SQUARE_SINE"] { grid-area: wave; }
+.skin-moog [data-control="CARRIER_IN_EXTERNAL_1"] { grid-area: carrier; }
+.skin-moog [data-control="LO_HI_LOW_0_HIGH_1"] { grid-area: high; }
+.skin-moog [data-control="RATE"] { grid-area: rate; }
+.skin-moog [data-control="FREQUENCY"] { grid-area: freq; }
+.skin-moog .control { z-index: 1; gap: 3px; }
+.skin-moog .control-label { min-height: 17px; color: #f6f5ee; font: 700 .59rem/1.1 Arial, sans-serif; letter-spacing: .06em; }
+.skin-moog .control-value { min-height: 0; font-size: .52rem; color: #ddd; }
+.skin-moog .knob-wrap { width: min(100%, 90px); height: 91px; }
+.skin-moog .knob-ticks { opacity: .7; }
+.skin-moog .knob-visual { inset: 10px auto auto 50%; margin-left: -36px; width: 72px; height: 72px; background: radial-gradient(circle, #eee8db 0 29%, #a7a69e 30% 35%, #323637 36% 67%, #101314 68%); box-shadow: 0 4px 7px #000b; }
+.skin-moog .knob-visual::after { top: 7px; height: 12px; background: #f9f6e8; }
+.skin-moog [data-control="DRIVE"] .knob-wrap { width: 67px; height: 76px; }
+.skin-moog [data-control="DRIVE"] .knob-visual { inset: 8px auto auto 50%; margin-left: -28px; width: 56px; height: 56px; }
+.skin-moog [data-control="SQUARE_SINE"] .knob-wrap { width: 74px; height: 72px; }
+.skin-moog [data-control="SQUARE_SINE"] .knob-visual { inset: 9px auto auto 50%; margin-left: -27px; width: 54px; height: 54px; }
+.skin-moog .toggle-input { min-width: 65px; min-height: 38px; padding: 2px; border: 3px solid #050c10; border-radius: 3px; color: #071522; background: linear-gradient(#27b4f5, #1475b8); box-shadow: inset 0 1px #a4deff, 0 2px 3px #0008; font-size: 0; }
+.skin-moog .toggle-input::after { content: ""; display: block; width: 44%; height: 27px; background: #0a5b9b; box-shadow: inset 1px 1px #a5d4ef; }
+.skin-moog .toggle-input[aria-pressed="true"] { background: linear-gradient(#27b4f5, #1475b8); box-shadow: inset 0 1px #a4deff, 0 2px 3px #0008; }
+.skin-moog .toggle-input[aria-pressed="true"]::after { margin-left: auto; }
+.skin-moog .pedal-mark { justify-content: flex-end; min-height: 51px; padding-right: 18px; font-size: 0; text-shadow: none; }
+.skin-moog .pedal-mark::after { content: "moog"; color: #f5f5f2; font: 900 2.2rem/.9 Arial Black, Arial, sans-serif; letter-spacing: -.1em; }
+.skin-moog .pedal-jacks { margin-top: auto; border: 0; color: #e9e9e3; }
+.skin-moog .pedal-bottom { min-height: 93px; border: 0; padding-top: 6px; }
+.skin-moog .footswitch { width: 66px; min-height: 66px; padding: 0; border-radius: 50%; color: transparent; background: radial-gradient(circle, #d5d6d1 0 49%, #838783 50% 56%, #deded8 57% 67%, #666a67 68%); box-shadow: 0 3px 0 #555, 0 6px 9px #000a; }
+
+/* GCB95: pitched ribbed rubber treadle on a narrow, cast-black wedge. */
+.skin-crybaby { --ink: #f7f7f4; --ink-muted: #c8cac8; width: min(100%, 342px); min-height: 720px; border: 3px solid #080909; border-radius: 35px 35px 13px 13px; background: linear-gradient(90deg, #080909, #383a39 11%, #181919 28% 72%, #393b3a 89%, #070808); color: #f5f5f2; }
+.skin-crybaby .pedal-face { min-height: 714px; padding: 16px 13px 11px; border-radius: 30px 30px 9px 9px; background: linear-gradient(90deg, #151717, #282a2a 13%, #111313 29% 71%, #292b2b 88%, #111313); box-shadow: inset 0 2px #ffffff20, inset 0 -6px #0007; }
+.skin-crybaby .pedal-face::before { display: none; }
+.skin-crybaby .pedal-screw { display: none; }
+.skin-crybaby .pedal-top { min-height: 24px; padding: 0; }
+.skin-crybaby .pedal-brand { display: none; }
+.skin-crybaby .pedal-name, .skin-crybaby .pedal-model { display: none; }
+.skin-crybaby .pedal-controls { flex: 1; display: flex; justify-content: center; padding: 0; }
+.skin-crybaby .control { width: 100%; height: auto; }
+.skin-crybaby .control-label, .skin-crybaby .control-value { display: none; }
+.skin-crybaby .rocker-control { width: 100%; height: 100%; min-height: 500px; margin: 0 auto; position: relative; perspective: 550px; }
+.skin-crybaby .rocker-visual { position: absolute; inset: 0; display: grid; place-items: center; transform: rotateX(var(--rocker-tilt)); transform-origin: 50% 100%; }
+.skin-crybaby .rocker-plate { position: relative; display: block; width: 100%; height: 100%; border: 8px solid #070808; border-radius: 15px 15px 8px 8px; clip-path: polygon(7% 0, 93% 0, 100% 100%, 0 100%); background: repeating-linear-gradient(0deg, #222424 0 6px, #070909 7px 11px, #272929 12px 16px); box-shadow: inset 10px 0 #56595855, inset -10px 0 #0008, 0 11px 12px #000b; }
+.skin-crybaby .rocker-plate::after { content: "cry baby"; position: absolute; top: 43%; left: 50%; transform: translate(-50%, -50%); width: 77%; padding: 12px 1px; border: 2px solid #313332; color: white; background: #0c0d0d; text-align: center; font: 900 1.7rem/1 Arial Black, Arial, sans-serif; letter-spacing: -.095em; text-shadow: none; text-transform: lowercase; }
+.skin-crybaby .rocker-ridge { position: absolute; inset: 0 6%; border-left: 3px solid #46494977; border-right: 3px solid #070909; pointer-events: none; }
+.skin-crybaby .rocker-ridge::before, .skin-crybaby .rocker-ridge::after { display: none; }
+.skin-crybaby .rocker-input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ns-resize; z-index: 3; }
+.skin-crybaby .rocker-control:has(.rocker-input:focus-visible) .rocker-visual { outline: 3px solid white; outline-offset: 3px; }
+.skin-crybaby .pedal-mark { display: none; }
+.skin-crybaby .pedal-jacks { border: 0; padding: 12px 0 3px; color: #bfc4c0; font-size: .56rem; }
+.skin-crybaby .pedal-bottom { min-height: 53px; padding: 1px 0 0; border: 0; }
+.skin-crybaby .footswitch { width: 160px; min-height: 30px; padding: 4px; border: 1px solid #343737; border-radius: 4px; color: #fafafa; background: linear-gradient(#4c5050, #171a1a); box-shadow: inset 0 1px #fff4, 0 2px 0 #000; font-size: .55rem; }
+.skin-crybaby .footswitch::after { content: "TOE SWITCH"; }
+
+@media (max-width: 520px) {
+  .skin-jhs .pedal-face { min-height: 624px; padding-left: 14px; padding-right: 14px; }
+  .skin-jhs .pedal-controls { grid-template-rows: 113px 83px; }
+  .skin-jhs .pedal-name { font-size: clamp(.89rem, 4.7vw, 1.08rem); }
+  .skin-jhs .knob-visual { width: 65px; height: 65px; margin-left: -32.5px; }
+  .skin-jhs .pedal-brand { top: 495px; }
+  .skin-ehx .pedal-face { min-height: 618px; padding-left: 13px; padding-right: 13px; }
+  .skin-ehx .pedal-brand { font-size: clamp(.9rem, 4vw, 1.27rem); }
+  .skin-ehx .knob-visual { width: 64px; height: 64px; margin-left: -32px; }
+  .skin-ehx .pedal-mark::after { font-size: clamp(2.6rem, 13vw, 3.25rem); }
+  .skin-sf300 .pedal-face { min-height: 644px; padding-left: 9px; padding-right: 9px; }
+  .skin-sf300 .knob-wrap { width: min(100%, 65px); }
+  .skin-sf300 .knob-visual { width: 54px; height: 54px; margin-left: -27px; }
+  .skin-moog .pedal-face { min-height: 718px; margin: 9px 14px; padding-left: 7px; padding-right: 7px; }
+  .skin-moog .pedal-controls { grid-template-columns: minmax(0, 1fr) 56px minmax(0, 1fr); gap: 3px; padding-left: 5px; padding-right: 5px; }
+  .skin-moog .pedal-controls::before, .skin-moog .pedal-controls::after { width: calc((100% - 76px) / 2); }
+  .skin-moog .knob-wrap { width: min(100%, 77px); }
+  .skin-moog .knob-visual { width: 62px; height: 62px; margin-left: -31px; }
+  .skin-moog [data-control="DRIVE"] .knob-wrap { width: 55px; }
+  .skin-moog [data-control="DRIVE"] .knob-visual { width: 48px; height: 48px; margin-left: -24px; }
+  .skin-moog .toggle-input { min-width: 52px; }
+  .skin-moog .pedal-name { top: 25px; right: 7px; width: auto; font-size: .58rem; }
+  .skin-moog .pedal-model { margin-top: 26px; font-size: .5rem; }
+  .skin-crybaby, .skin-crybaby .pedal-face { min-height: 710px; }
+  .skin-crybaby .control { height: auto; }
+  .skin-crybaby .rocker-control { height: 100%; min-height: 490px; }
+}

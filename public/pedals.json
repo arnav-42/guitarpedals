@@ -1,0 +1,158 @@
+{
+  "pedals": [
+    {
+      "id": "analog_delay",
+      "dsp": "analog_delay.dsp",
+      "brand": "MXR",
+      "name": "Carbon Copy M169 Analog Delay",
+      "wasm": "dsp/analog_delay.wasm",
+      "json": "dsp/analog_delay.json",
+      "inputs": 1,
+      "outputs": 1,
+      "dspName": "MXR Carbon Copy M169 Analog Delay"
+    },
+    {
+      "id": "auto_wah",
+      "dsp": "auto_wah.dsp",
+      "brand": "Musitronics",
+      "name": "Mu-Tron III Auto-Wah (original)",
+      "wasm": "dsp/auto_wah.wasm",
+      "json": "dsp/auto_wah.json",
+      "inputs": 1,
+      "outputs": 1,
+      "dspName": "Musitronics Mu-Tron III Auto-Wah (original)"
+    },
+    {
+      "id": "bitcrusher",
+      "dsp": "bitcrusher.dsp",
+      "brand": "JHS",
+      "name": "3 Series Bit Crusher",
+      "wasm": "dsp/bitcrusher.wasm",
+      "json": "dsp/bitcrusher.json",
+      "inputs": 1,
+      "outputs": 1,
+      "dspName": "JHS 3 Series Bit Crusher"
+    },
+    {
+      "id": "chorus",
+      "dsp": "chorus.dsp",
+      "brand": "BOSS",
+      "name": "CE-2 Chorus (original)",
+      "wasm": "dsp/chorus.wasm",
+      "json": "dsp/chorus.json",
+      "inputs": 1,
+      "outputs": 1,
+      "dspName": "BOSS CE-2 Chorus (original)"
+    },
+    {
+      "id": "clean_boost",
+      "dsp": "clean_boost.dsp",
+      "brand": "MXR",
+      "name": "Micro Amp M133",
+      "wasm": "dsp/clean_boost.wasm",
+      "json": "dsp/clean_boost.json",
+      "inputs": 1,
+      "outputs": 1,
+      "dspName": "MXR Micro Amp M133"
+    },
+    {
+      "id": "flanger",
+      "dsp": "flanger.dsp",
+      "brand": "Electro-Harmonix",
+      "name": "Deluxe Electric Mistress XO",
+      "wasm": "dsp/flanger.wasm",
+      "json": "dsp/flanger.json",
+      "inputs": 1,
+      "outputs": 2,
+      "dspName": "Electro-Harmonix Deluxe Electric Mistress XO"
+    },
+    {
+      "id": "octave_down",
+      "dsp": "octave_down.dsp",
+      "brand": "BOSS",
+      "name": "OC-2 Octave Down",
+      "wasm": "dsp/octave_down.wasm",
+      "json": "dsp/octave_down.json",
+      "inputs": 1,
+      "outputs": 1,
+      "dspName": "BOSS OC-2 Octave Down"
+    },
+    {
+      "id": "octave_fuzz",
+      "dsp": "octave_fuzz.dsp",
+      "brand": "Behringer",
+      "name": "SF300 Super Fuzz",
+      "wasm": "dsp/octave_fuzz.wasm",
+      "json": "dsp/octave_fuzz.json",
+      "inputs": 1,
+      "outputs": 1,
+      "dspName": "Behringer SF300 Super Fuzz"
+    },
+    {
+      "id": "phaser",
+      "dsp": "phaser.dsp",
+      "brand": "MXR",
+      "name": "Phase 90 M101",
+      "wasm": "dsp/phaser.wasm",
+      "json": "dsp/phaser.json",
+      "inputs": 1,
+      "outputs": 1,
+      "dspName": "MXR Phase 90 M101"
+    },
+    {
+      "id": "ring_modulator",
+      "dsp": "ring_modulator.dsp",
+      "brand": "Moog",
+      "name": "Moogerfooger MF-102 Ring Modulator",
+      "wasm": "dsp/ring_modulator.wasm",
+      "json": "dsp/ring_modulator.json",
+      "inputs": 2,
+      "outputs": 3,
+      "dspName": "Moog Moogerfooger MF-102 Ring Modulator"
+    },
+    {
+      "id": "tremolo",
+      "dsp": "tremolo.dsp",
+      "brand": "BOSS",
+      "name": "TR-2 Tremolo",
+      "wasm": "dsp/tremolo.wasm",
+      "json": "dsp/tremolo.json",
+      "inputs": 1,
+      "outputs": 1,
+      "dspName": "BOSS TR-2 Tremolo"
+    },
+    {
+      "id": "uni_vibe",
+      "dsp": "uni_vibe.dsp",
+      "brand": "MXR",
+      "name": "Uni-Vibe M68",
+      "wasm": "dsp/uni_vibe.wasm",
+      "json": "dsp/uni_vibe.json",
+      "inputs": 1,
+      "outputs": 1,
+      "dspName": "MXR Uni-Vibe M68"
+    },
+    {
+      "id": "vibrato",
+      "dsp": "vibrato.dsp",
+      "brand": "BOSS",
+      "name": "VB-2 Vibrato (original)",
+      "wasm": "dsp/vibrato.wasm",
+      "json": "dsp/vibrato.json",
+      "inputs": 1,
+      "outputs": 1,
+      "dspName": "BOSS VB-2 Vibrato (original)"
+    },
+    {
+      "id": "wah",
+      "dsp": "wah.dsp",
+      "brand": "Dunlop",
+      "name": "Cry Baby Standard GCB95",
+      "wasm": "dsp/wah.wasm",
+      "json": "dsp/wah.json",
+      "inputs": 1,
+      "outputs": 1,
+      "dspName": "Dunlop Cry Baby Standard GCB95"
+    }
+  ]
+}

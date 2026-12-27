@@ -1,0 +1,58 @@
+{
+	"name": "Dunlop Cry Baby Standard GCB95",
+	"filename": "wah.dsp",
+	"version": "2.95.5",
+	"compile_options": "-lang wasm -fpga-mem-th 4 -ct 1 -es 1 -mcd 16 -mdd 1024 -mdy 33 -single -ftz 0",
+	"library_list": ["/opt/homebrew/Cellar/faust/2.95.5/share/faust/stdfaust.lib","/opt/homebrew/Cellar/faust/2.95.5/share/faust/basics.lib","/opt/homebrew/Cellar/faust/2.95.5/share/faust/vaeffects.lib","/opt/homebrew/Cellar/faust/2.95.5/share/faust/maths.lib","/opt/homebrew/Cellar/faust/2.95.5/share/faust/platform.lib","/opt/homebrew/Cellar/faust/2.95.5/share/faust/signals.lib"],
+	"include_pathnames": ["/opt/homebrew/Cellar/faust/2.95.5/share/faust","/opt/homebrew/Cellar/faust/2.95.5/bin//share/faust","/usr/local/share/faust","/usr/share/faust","/Users/arnav/GithubRepos/guitarpedals","/Users/arnav/GithubRepos/guitarpedals"],
+	"size": 128,
+	"inputs": 1,
+	"outputs": 1,
+	"meta": [ 
+		{ "basics.lib/bypass1:author": "Julius Smith" },
+		{ "basics.lib/name": "Faust Basic Element Library" },
+		{ "basics.lib/toggle:author": "Vince" },
+		{ "basics.lib/version": "1.23.10" },
+		{ "compile_options": "-lang wasm -fpga-mem-th 4 -ct 1 -es 1 -mcd 16 -mdd 1024 -mdy 33 -single -ftz 0" },
+		{ "filename": "wah.dsp" },
+		{ "maths.lib/author": "GRAME" },
+		{ "maths.lib/copyright": "GRAME" },
+		{ "maths.lib/license": "LicenseRef-LGPL-2.1-or-later-with-Faust-exception" },
+		{ "maths.lib/name": "Faust Math Library" },
+		{ "maths.lib/version": "2.9.6" },
+		{ "name": "Dunlop Cry Baby Standard GCB95" },
+		{ "platform.lib/name": "Generic Platform Library" },
+		{ "platform.lib/version": "1.3.2" },
+		{ "signals.lib/name": "Faust Routing Library" },
+		{ "signals.lib/version": "1.8.3" },
+		{ "vaeffects.lib/name": "Faust Virtual Analog Filter Effect Library" },
+		{ "vaeffects.lib/version": "1.7.2" },
+		{ "version": "1.0" }
+	],
+	"ui": [ 
+		{
+			"type": "vgroup",
+			"label": "Dunlop Cry Baby Standard GCB95",
+			"items": [ 
+				{
+					"type": "hslider",
+					"label": "ROCKER PEDAL (HEEL=0, TOE=1)",
+					"varname": "fHslider0",
+					"shortname": "ROCKER_PEDAL_HEEL_0_TOE_1",
+					"address": "/Dunlop_Cry_Baby_Standard_GCB95/ROCKER_PEDAL__HEEL=0__TOE=1_",
+					"init": 0.5,
+					"min": 0,
+					"max": 1,
+					"step": 0.001
+				},
+				{
+					"type": "button",
+					"label": "TOE SWITCH",
+					"varname": "fButton0",
+					"shortname": "TOE_SWITCH",
+					"address": "/Dunlop_Cry_Baby_Standard_GCB95/TOE_SWITCH"
+				}
+			]
+		}
+	]
+}
